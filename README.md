@@ -31,10 +31,10 @@ then your JSON URL is:
 ### Example
 
 Now-playing page:
-`https://nowplaying.aiden.tv/621690590fa42b6e14340651`
+`https://nowplaying.aiden.tv/xxxxxxxx`
 
 JSON URL:
-`https://spotify.aidenwallis.co.uk/u/621690590fa42b6e14340651?json=true`
+`https://spotify.aidenwallis.co.uk/u/xxxxxxxxxx?json=true`
 
 ## Setup
 
